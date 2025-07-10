@@ -8,6 +8,4 @@
   - [패키지 구조](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
   - [테스트 코드 작성 규칙](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EA%B7%9C%EC%B9%99)
   - [코드 리뷰 목적](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EB%AA%A9%EC%A0%81)
-
-
-
+  - [기술 스택 선택 및 이유](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0-%EC%A0%95%EB%A6%AC)
