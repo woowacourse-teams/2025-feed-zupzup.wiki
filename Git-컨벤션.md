@@ -1,12 +1,12 @@
 ## 커밋 컨벤션
 
-### Squash merge
+### ✅ Squash merge
 
 #### 선택 이유
 - 불필요한 커밋 히스토리를 깔끔하게 정리 가능
 - 대분류, 소분류가 발생하기에 장애 발생시 히스토리 추적이 쉽다
 
-### 커밋 메시지 컨벤션
+### ✅ 커밋 메시지 컨벤션
 
 | Type | 설명 |
 |------|------|
@@ -27,7 +27,7 @@ feat: 초기 기능 개발
 
 ## 이슈 컨벤션
 
-### Issue Template
+### ✅ Issue Template
 
 #### Task Template
 ```text
@@ -41,7 +41,7 @@ feat: 초기 기능 개발
 
 ## 🙋🏻 참고할만한 자료(선택)
 ```
-### Bug Template
+#### Bug Template
 ```text
 ## 🐞 어떤 버그인가요?
 > 어떤 버그인지 간결하게 설명해주세요
@@ -58,11 +58,11 @@ feat: 초기 기능 개발
 ## 참고할만한 자료(선택)
 ```
 
-### 네이밍 컨벤션
+### ✅ 네이밍 컨벤션
 
 - 작업 내용만 적기
 
-### Issue Label
+### ✅ Issue Label
 ```text
 ✨feature : 새로운 기능 추가
 🎬release : 배포 작업
@@ -74,7 +74,7 @@ feat: 초기 기능 개발
 
 ## PR 컨벤션
 
-### PR Template
+### ✅ PR Template
 
 ```text
 ## 😉 연관 이슈
@@ -84,13 +84,16 @@ feat: 초기 기능 개발
 ## 💬 리뷰 중점사항
 ```
 
-### PR 네이밍 컨벤션
+### ✅ PR 네이밍 컨벤션
 
 - 작업 내용만 적기
 
 ## 브랜치 전략
 
-- Git Flow
+### ✅ Git Flow
+
+![image](https://github.com/user-attachments/assets/5599b222-80cb-4818-b7d8-d1547f5628f5)
+
 ```text
 main: 배포 가능한 안정적인 코드
 develop: 개발 중인 코드
@@ -100,12 +103,12 @@ hotfix branches: 긴급 수정 브랜치
 참고사항
 release 브랜치는 사용하지 않음 (현재 프로젝트 단계에서 불필요하다고 판단)
 
-### 브랜치 네이밍 컨벤션
+### ✅ 브랜치 네이밍 컨벤션
 ```text
 {prefix}/#{이슈번호}-{도메인}
 ```
 
-### Prefix 종류
+### ✅ Prefix 종류
 ```text
 feature: 새로운 기능 개발
 hotfix: 긴급 버그 수정
