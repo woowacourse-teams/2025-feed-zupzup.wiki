@@ -1,11 +1,11 @@
 ## [[피드줍줍 개발문서]]
 
 - [공통 개발문서](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%EA%B3%B5%ED%86%B5-%EA%B0%9C%EB%B0%9C%EB%AC%B8%EC%84%9C)
+  - [Git 컨벤션](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 - [프론트 개발문서](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B0%9C%EB%B0%9C%EB%AC%B8%EC%84%9C)
 
 - [백엔드 개발문서](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C%EB%AC%B8%EC%84%9C)
-  - [Git 컨벤션](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [코드 컨벤션](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [패키지 구조](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
   - [테스트 코드 작성 규칙](https://github.com/woowacourse-teams/2025-feed-zupzup/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EA%B7%9C%EC%B9%99)
