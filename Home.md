@@ -21,9 +21,9 @@
 </td>
 </tr>
 <tr>
-<td><b>분주</b></td>
-<td><b>캉골</b></td>
-<td><b>우디</b></td>
+<td align="center"><b>분주</b></td>
+<td align="center"><b>캉골</b></td>
+<td align="center"><b>우디</b></td>
 </tr>
 </table>
 
@@ -53,10 +53,10 @@
 </td>
 </tr>
 <tr>
-<td><b>웨이드</b></td>
-<td><b>폰트</b></td>
-<td><b>윌슨</b></td>
-<td><b>젠슨</b></td>
+<td align="center"><b>웨이드</b></td>
+<td align="center"><b>폰트</b></td>
+<td align="center"><b>윌슨</b></td>
+<td align="center"><b>젠슨</b></td>
 </tr>
 </table>
 
