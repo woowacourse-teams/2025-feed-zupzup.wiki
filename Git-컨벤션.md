@@ -92,13 +92,14 @@ feat: 초기 기능 개발
 
 ### ✅ Git Flow
 
-![image](https://github.com/user-attachments/assets/5599b222-80cb-4818-b7d8-d1547f5628f5)
+<img width="600" height="400" alt="Image" src="https://github.com/user-attachments/assets/285aca38-e7bc-4edd-957b-5509d10d54db" />
 
 ```text
-main: 배포 가능한 안정적인 코드
+main: 배포된 코드
+release : 배포 가능한 안정적인 코드
 develop: 개발 중인 코드
 feature branches: 기능별 개발 브랜치
-hotfix branches: 긴급 수정 브랜치
+fix branches: 수정 브랜치
 ````
 참고사항
 release 브랜치는 사용하지 않음 (현재 프로젝트 단계에서 불필요하다고 판단)
