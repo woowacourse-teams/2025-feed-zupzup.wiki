@@ -1,9 +1,64 @@
-# 피드줍줍 팀
+## 🤟 피드줍줍팀 소개
 
+### Front-End
 
-  |   |   |   |   |   |  
--- | -- | -- | -- | -- | -- | --
-분주 | 캉골 | 우디 | 폰트 | 웨이드 | 윌슨 | 젠슨
+<table>
+<tr>
+<td>
+<a href="https://github.com/bunju20">
+<img src="https://avatars.githubusercontent.com/u/85238126?v=4" width="100px" />
+</a>
+</td>
+<td>
+<a href="https://github.com/mun-kyeong">
+<img src="https://avatars.githubusercontent.com/u/96461334?v=4" width="100px" />
+</a>
+</td>
+<td>
+<a href="https://github.com/yeongipark">
+<img src="https://avatars.githubusercontent.com/u/122340316?v=4" width="100px" />
+</a>
+</td>
+</tr>
+<tr>
+<td><b>분주</b></td>
+<td><b>캉골</b></td>
+<td><b>우디</b></td>
+</tr>
+</table>
+
+### Back-End
+
+<table>
+<tr>
+<td>
+<a href="https://github.com/KoSeonJe">
+<img src="https://avatars.githubusercontent.com/u/127813439?v=4" width="100px" />
+</a>
+</td>
+<td>
+<a href="https://github.com/yeong0jae">
+<img src="https://avatars.githubusercontent.com/u/83624600?v=4" width="100px" />
+</a>
+</td>
+<td>
+<a href="https://github.com/phk1128">
+<img src="https://avatars.githubusercontent.com/u/122284322?v=4" width="100px" />
+</a>
+</td>
+<td>
+<a href="https://github.com/CodingMasterLSW">
+<img src="https://avatars.githubusercontent.com/u/108395670?v=4" width="100px" />
+</a>
+</td>
+</tr>
+<tr>
+<td><b>웨이드</b></td>
+<td><b>폰트</b></td>
+<td><b>윌슨</b></td>
+<td><b>젠슨</b></td>
+</tr>
+</table>
 
 ## 피드줍줍 5원칙
 
